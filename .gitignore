@@ -1,0 +1,27 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Ll]ogs/
+/[Oo]bj/
+/[Uu]ser[Ss]ettings/
+
+# Visual Studio files
+.vs/
+*.csproj
+*.sln
+
+# Build related files
+/[Bb]uilds/
+/[Ss]witch[Ii][Ll]2[Cc][Pp][Pp][Cc]ache/
+/[Ss]witch[Ii][Ll]2[Cc][Pp][Pp][Ss]tats/
+
+# Memory Profiler files
+/[Mm]emory[Cc]aptures/
+
+# Other common exclusions
+*.unityproj
+*.suo
+*.user
+*.pidb
+*.booproj
+*.DS_Store
